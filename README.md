@@ -100,6 +100,5 @@ yarn verify --network optimismSepolia
 
 ### 1. Live Demo
 
-- **Website URL:** [Điền Link Vercel của bạn vào đây]
-- **MyUSDEngine Contract:** [Điền Link Etherscan]
-- **MyUSD Token:** [Điền Link Etherscan]
+- **Website URL:** https://challenge-myusd-stablecoin.vercel.app
+- **MyUSDEngine Contract:** https://sepolia-optimism.etherscan.io/address/0xA62F2Bf952475aE871DB5106Fb19B46c33ff85c5
